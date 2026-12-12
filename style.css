@@ -35,7 +35,7 @@
   --nt-weight-label: 500;
   --nt-weight-button: 600;
   --nt-weight-body: 400;
-  --mt-accent: #7a9bb8;
+  --mt-accent: #d95791;
   --mt-accent-contrast: #0a0e14;
   --mt-radius: 0px;
   --mt-nav-width-user: 222px;
@@ -356,8 +356,8 @@ body.mt-enabled::after {
   height: 7px;
   border-radius: 50%;
   background: var(--mt-success);
-  /* Donsac: muted blue halo — never mint/lime success glow */
-  box-shadow: 0 0 0 4px color-mix(in srgb, var(--mt-accent, #7a9bb8) 18%, transparent);
+  /* Donsac: muted pink halo — never mint/lime success glow */
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--mt-accent, #d95791) 18%, transparent);
   flex: 0 0 auto;
 }
 
@@ -4133,7 +4133,7 @@ body.mt-enabled .nt-timeline-node.is-focus-flash {
 
 .nt-timeline-role.role-user {
   color: color-mix(in srgb,var(--mt-info) 72%,var(--mt-text));
-  background: rgba(72,137,224,.12);
+  background: rgba(217,87,145,.12);
 }
 
 .nt-timeline-role.role-character {
@@ -4571,9 +4571,9 @@ body.mt-enabled .mt-header-profile-current:disabled {
 body.mt-enabled #set_character_world.world_set,
 body.mt-enabled #world_button.world_set,
 body.mt-enabled #persona_lore_button.world_set {
-  color: var(--active, #7a9bb8);
-  border-color: color-mix(in srgb, var(--active, #7a9bb8) 62%, var(--mt-border));
-  background: color-mix(in srgb, var(--active, #7a9bb8) 13%, rgba(255,255,255,.025));
+  color: var(--active, #d95791);
+  border-color: color-mix(in srgb, var(--active, #d95791) 62%, var(--mt-border));
+  background: color-mix(in srgb, var(--active, #d95791) 13%, rgba(255,255,255,.025));
 }
 
 body.mt-enabled #set_character_world.world_set svg,
@@ -13083,7 +13083,7 @@ body.mt-enabled .nt-community-composer textarea {
   border-radius: 6px;
   background: rgba(255,255,255,.055);
   font: 600 .9em/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;
-  color: color-mix(in srgb,var(--mt-accent) 45%,#eef1ff);
+  color: color-mix(in srgb,var(--mt-accent) 45%,#f4eaf0);
 }
 
 .nt-community-markdown pre {
@@ -26078,7 +26078,7 @@ body.mt-enabled dialog#nt-extension-settings-popup.nt-extension-settings-popup-d
 .nt-catalogue-toolbar-filters select { min-width: 140px; padding: 0 32px 0 10px; }
 .nt-catalogue-upload-button { display: inline-flex; align-items: center; gap: 7px; padding: 0 12px; font-weight: 700; }
 .nt-catalogue-upload-button svg { width: 17px; height: 17px; fill: currentColor; }
-.nt-catalogue-upload-button small { padding: 2px 6px; border-radius: 999px; background: color-mix(in srgb, var(--mt-accent) 18%, transparent); color: var(--mt-accent-text, #a8c0d4); }
+.nt-catalogue-upload-button small { padding: 2px 6px; border-radius: 999px; background: color-mix(in srgb, var(--mt-accent) 18%, transparent); color: var(--mt-accent-text, #e3a1bd); }
 
 .nt-catalogue-layout {
   min-height: 0;
@@ -26300,7 +26300,7 @@ body.mt-enabled dialog#nt-extension-settings-popup.nt-extension-settings-popup-d
 .nt-catalogue-replace-summary,
 .nt-catalogue-replace-image-warning { display: flex; align-items: flex-start; gap: 10px; padding: 10px; border: 1px solid var(--mt-border); border-radius: 9px; background: var(--mt-surface-2); }
 .nt-catalogue-replace-summary > span,
-.nt-catalogue-replace-image-warning > span { flex: 0 0 20px; width: 20px; height: 20px; color: var(--mt-accent-text, #a8c0d4); }
+.nt-catalogue-replace-image-warning > span { flex: 0 0 20px; width: 20px; height: 20px; color: var(--mt-accent-text, #e3a1bd); }
 .nt-catalogue-replace-summary svg,
 .nt-catalogue-replace-image-warning svg { width: 100%; height: 100%; fill: currentColor; }
 .nt-catalogue-replace-summary > div,
@@ -26360,7 +26360,7 @@ body.mt-enabled .nt-catalogue-upload-source-card > span {
   place-items: center;
   border-radius: 8px;
   background: var(--mt-surface-1);
-  color: var(--mt-accent-text, #a8c0d4);
+  color: var(--mt-accent-text, #e3a1bd);
 }
 body.mt-enabled .nt-catalogue-upload-source-card > span svg {
   width: 18px;
@@ -26659,12 +26659,12 @@ body.mt-enabled .nt-catalogue-library-empty small {
   letter-spacing:.03em;
   text-transform:uppercase;
 }
-.nt-catalogue-rating-badge.is-sfw { color:#bff4d0; border-color:rgba(100,214,141,.36); background:rgba(20,73,42,.72); }
+.nt-catalogue-rating-badge.is-sfw { color:#e3a1bd; border-color:rgba(217,87,145,.36); background:rgba(75,25,48,.72); }
 .nt-catalogue-rating-badge.is-nsfw { color:#ffd0d0; border-color:rgba(255,113,113,.38); background:rgba(92,25,35,.78); }
 .nt-catalogue-review-badge.is-pending { color:#ffe2a8; border-color:rgba(244,184,76,.42); background:rgba(92,65,17,.78); }
 .nt-catalogue-review-badge.is-rejected { color:#ffb9c0; border-color:rgba(255,91,111,.42); background:rgba(91,20,32,.8); }
-.nt-catalogue-review-badge.is-approved { color:#bff4d0; border-color:rgba(100,214,141,.32); background:rgba(20,73,42,.7); }
-.nt-catalogue-nav [data-nt-catalogue-mod-nav] small:not(:empty) { color:var(--mt-accent-text, #a8c0d4); }
+.nt-catalogue-review-badge.is-approved { color:#e3a1bd; border-color:rgba(217,87,145,.32); background:rgba(75,25,48,.7); }
+.nt-catalogue-nav [data-nt-catalogue-mod-nav] small:not(:empty) { color:var(--mt-accent-text, #e3a1bd); }
 .nt-catalogue-nav [data-nt-catalogue-mod-nav] small { min-width:22px; text-align:center; }
 
 @media (max-width: 720px), (max-height: 560px) and (pointer: coarse) {
@@ -26776,7 +26776,7 @@ body.mt-enabled #nt-character-details-modal[data-nt-character-details-context="c
   border: 1px solid var(--mt-border);
   border-radius: 8px;
   background: var(--mt-surface-1);
-  color: var(--mt-accent-text, #a8c0d4);
+  color: var(--mt-accent-text, #e3a1bd);
 }
 
 .nt-catalogue-detail-acquisitions svg {
@@ -33113,12 +33113,12 @@ body.mt-enabled .mt-sidebar-bottom button {
 
 body.mt-enabled .mt-nav button.is-active {
   background: transparent !important;
-  border-left: 2px solid var(--mt-accent, #7a9bb8) !important;
-  color: var(--mt-accent, #7a9bb8) !important;
+  border-left: 2px solid var(--mt-accent, #d95791) !important;
+  color: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled .mt-nav button.is-active::before {
-  background: var(--mt-accent, #7a9bb8) !important;
+  background: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled input:not([type="range"]):not([type="checkbox"]):not([type="radio"]):not([type="color"]),
@@ -33342,7 +33342,7 @@ body.mt-enabled .menu_button_icon {
 
 /* =============================================================================
    Donsac UI feedback patch (0.1.14-donsac.4)
-   - Muted steel-blue accent (#7a9bb8) for interactive chrome
+   - Muted rose-pink accent (#d95791) for interactive chrome
    - Kill leftover green/lime + gray-as-accent where accents belong
    - Compact send form + force gray send icons
    - Home update contrast
@@ -33353,11 +33353,11 @@ body.mt-enabled .menu_button_icon {
    ============================================================================= */
 
 body.mt-enabled {
-  --mt-accent: #7a9bb8;
+  --mt-accent: #d95791;
   --mt-accent-contrast: #0a0e14;
-  --mt-accent-text: #a8c0d4;
-  --active: #7a9bb8;
-  --golden: #7a9bb8;
+  --mt-accent-text: #e3a1bd;
+  --active: #d95791;
+  --golden: #d95791;
   /* Kill ST theme salmon/pink/peach body text + green accents leaking in. */
   --SmartThemeBodyColor: #d6d6d6;
   --SmartThemeEmColor: #aeaeae;
@@ -33370,7 +33370,7 @@ body.mt-enabled {
   --SmartThemeUserMesBlurTintColor: #000000;
   --SmartThemeShadowColor: transparent;
   color: #d6d6d6;
-  accent-color: #7a9bb8;
+  accent-color: #d95791;
 }
 
 /* Cover ANY previous view while Lorebooks mounts (Home, Chat, other workspaces). */
@@ -33524,8 +33524,8 @@ body.mt-enabled .nt-home-update-notice.is-update-installed .nt-home-update-icon 
 body.mt-enabled .nt-home-update-now,
 body.mt-enabled .nt-home-update-recheck,
 body.mt-enabled a.nt-home-update-now {
-  border: 1px solid var(--mt-accent, #7a9bb8) !important;
-  background: var(--mt-accent, #7a9bb8) !important;
+  border: 1px solid var(--mt-accent, #d95791) !important;
+  background: var(--mt-accent, #d95791) !important;
   color: var(--mt-accent-contrast, #0a0e14) !important;
   text-decoration: none !important;
 }
@@ -33533,14 +33533,14 @@ body.mt-enabled a.nt-home-update-now {
 body.mt-enabled .nt-home-update-now:hover:not(:disabled),
 body.mt-enabled .nt-home-update-recheck:hover:not(:disabled),
 body.mt-enabled a.nt-home-update-now:hover {
-  background: color-mix(in srgb, var(--mt-accent, #7a9bb8) 82%, #fff) !important;
+  background: color-mix(in srgb, var(--mt-accent, #d95791) 82%, #fff) !important;
   color: var(--mt-accent-contrast, #0a0e14) !important;
   filter: none !important;
 }
 
 body.mt-enabled .nt-home-update-link:hover {
   background: transparent !important;
-  color: var(--mt-accent, #7a9bb8) !important;
+  color: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled .nt-home-hero-actions button,
@@ -33548,25 +33548,25 @@ body.mt-enabled .nt-home-community-open,
 body.mt-enabled .nt-home-getting-started button.is-primary,
 body.mt-enabled .nt-home-collection-tabs button.is-active,
 body.mt-enabled .nt-home-collection-tabs button[aria-selected="true"] {
-  background: var(--mt-accent, #7a9bb8) !important;
+  background: var(--mt-accent, #d95791) !important;
   color: var(--mt-accent-contrast, #0a0e14) !important;
-  border-color: var(--mt-accent, #7a9bb8) !important;
+  border-color: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled a,
 body.mt-enabled .link-like,
 body.mt-enabled .nt-home-update-link {
-  color: color-mix(in srgb, var(--mt-accent, #7a9bb8) 82%, #d6d6d6);
+  color: color-mix(in srgb, var(--mt-accent, #d95791) 82%, #d6d6d6);
 }
 
-/* Share to Community + character editor accents: muted blue, never lime */
+/* Share to Community + character editor accents: muted pink, never lime */
 body.mt-enabled :is(
   #nt-lorebook-workspace .nt-native-community-share-lorebook,
   #nt-character-create-modal[data-nt-character-editor-mode="edit"] .nt-native-community-share-character
 ) {
-  border-color: color-mix(in srgb, var(--mt-accent, #7a9bb8) 42%, var(--mt-border, #7a7a7a)) !important;
-  background: color-mix(in srgb, var(--mt-accent, #7a9bb8) 10%, transparent) !important;
-  color: var(--mt-accent, #7a9bb8) !important;
+  border-color: color-mix(in srgb, var(--mt-accent, #d95791) 42%, var(--mt-border, #7a7a7a)) !important;
+  background: color-mix(in srgb, var(--mt-accent, #d95791) 10%, transparent) !important;
+  color: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled :is(
@@ -33582,7 +33582,7 @@ body.mt-enabled #nt-character-create-modal #avatar_div *,
 body.mt-enabled #nt-character-create-modal .nt-character-create-header-actions :is(i, svg, .fa, .fas, .fa-solid),
 body.mt-enabled #nt-character-create-modal .nt-character-create-actions :is(i, svg, .fa, .fas, .fa-solid),
 body.mt-enabled #nt-character-create-modal #tags_div :is(i, .fa, .fas, .fa-solid, .menu_button) {
-  color: var(--mt-accent, #7a9bb8) !important;
+  color: var(--mt-accent, #d95791) !important;
   fill: currentColor !important;
 }
 
@@ -33592,9 +33592,9 @@ body.mt-enabled #nt-character-create-modal input[type="range"],
 body.mt-enabled #form_create input[type="range"],
 body.mt-enabled .neo-range-slider,
 body.mt-enabled .range-block-range input[type="range"] {
-  accent-color: var(--mt-accent, #7a9bb8) !important;
+  accent-color: var(--mt-accent, #d95791) !important;
   --nt-range-track: #7a7a7a !important;
-  --nt-range-progress: color-mix(in srgb, var(--mt-accent, #7a9bb8) 55%, #7a7a7a) !important;
+  --nt-range-progress: color-mix(in srgb, var(--mt-accent, #d95791) 55%, #7a7a7a) !important;
 }
 
 body.mt-enabled input[type="range"]::-webkit-slider-runnable-track,
@@ -33613,9 +33613,9 @@ body.mt-enabled .neo-range-slider::-webkit-slider-thumb {
   width: 14px !important;
   height: 14px !important;
   margin-top: -5.5px !important;
-  border: 1px solid color-mix(in srgb, var(--mt-accent, #7a9bb8) 70%, #d6d6d6) !important;
+  border: 1px solid color-mix(in srgb, var(--mt-accent, #d95791) 70%, #d6d6d6) !important;
   border-radius: 0 !important;
-  background: var(--mt-accent, #7a9bb8) !important;
+  background: var(--mt-accent, #d95791) !important;
   box-shadow: none !important;
 }
 
@@ -33630,9 +33630,9 @@ body.mt-enabled input[type="range"]::-moz-range-thumb,
 body.mt-enabled #nt-character-create-modal input[type="range"]::-moz-range-thumb {
   width: 14px !important;
   height: 14px !important;
-  border: 1px solid color-mix(in srgb, var(--mt-accent, #7a9bb8) 70%, #d6d6d6) !important;
+  border: 1px solid color-mix(in srgb, var(--mt-accent, #d95791) 70%, #d6d6d6) !important;
   border-radius: 0 !important;
-  background: var(--mt-accent, #7a9bb8) !important;
+  background: var(--mt-accent, #d95791) !important;
   box-shadow: none !important;
 }
 
@@ -33664,7 +33664,7 @@ body.mt-enabled #nt-character-create-modal :is(.fa, .fas, .far, .fab, .fa-solid,
 body.mt-enabled #nt-character-create-modal .menu_button:is(.fa, .fas, .fa-solid),
 body.mt-enabled #nt-character-create-modal #tags_div :is(.fa, .fas, .fa-solid),
 body.mt-enabled #form_create :is(.fa, .fas, .fa-solid) {
-  color: var(--mt-accent, #7a9bb8) !important;
+  color: var(--mt-accent, #d95791) !important;
 }
 
 body.mt-enabled #chat .mes :is(.fa, .fas, .fa-solid, .fad, .fa-duotone),
@@ -33732,20 +33732,20 @@ body.mt-enabled #chat .mes .mes_edit_buttons > .mes_edit_delete.menu_button {
   background: #141414 !important;
 }
 
-/* Interactive “on” states: muted blue instead of ST lime/green */
+/* Interactive “on” states: muted pink instead of ST lime/green */
 body.mt-enabled .menu_button.fav_on,
 body.mt-enabled .fav_on,
 body.mt-enabled .toggle_on,
 body.mt-enabled .world_entry_form_control .toggle_on,
 body.mt-enabled .neo-range-counter {
-  color: var(--mt-accent, #7a9bb8) !important;
+  color: var(--mt-accent, #d95791) !important;
 }
 
 /* =============================================================================
    Donsac UI feedback patch (0.1.14-donsac.5)
    - Meta boxes clear of avatar
-   - Modal opacity / compact ranges: thin track, blue thumb (no fat grey fill)
-   - Chat Appearance User tabs: muted blue active (not lime)
+   - Modal opacity / compact ranges: thin track, pink thumb (no fat grey fill)
+   - Chat Appearance User tabs: muted pink active (not lime)
    - Character list: gray text + restore FA icons (not salmon/pink/hollow)
    - Full SmartTheme pink/green remaps
    ============================================================================= */
@@ -33763,7 +33763,7 @@ body.mt-enabled .nt-pref-setting-control input[type="range"] {
   background: transparent !important;
   border: 0 !important;
   box-shadow: none !important;
-  accent-color: #7a9bb8 !important;
+  accent-color: #d95791 !important;
 }
 
 body.mt-enabled .nt-modal-opacity-control input[type="range"]::-webkit-slider-runnable-track,
@@ -33783,9 +33783,9 @@ body.mt-enabled .nt-pref-setting-control input[type="range"]::-webkit-slider-thu
   width: 12px !important;
   height: 12px !important;
   margin-top: -4.5px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
@@ -33803,7 +33803,7 @@ body.mt-enabled .nt-chat-appearance-number-control input[type="range"]::-moz-ran
 body.mt-enabled .nt-pref-setting-control input[type="range"]::-moz-range-progress {
   height: 3px !important;
   border-radius: 0 !important;
-  background: color-mix(in srgb, #7a9bb8 55%, #7a7a7a) !important;
+  background: color-mix(in srgb, #d95791 55%, #7a7a7a) !important;
 }
 
 body.mt-enabled .nt-modal-opacity-control input[type="range"]::-moz-range-thumb,
@@ -33811,24 +33811,24 @@ body.mt-enabled .nt-chat-appearance-number-control input[type="range"]::-moz-ran
 body.mt-enabled .nt-pref-setting-control input[type="range"]::-moz-range-thumb {
   width: 12px !important;
   height: 12px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
-/* Chat Appearance / User tabs: muted blue active, never lime/olive */
+/* Chat Appearance / User tabs: muted pink active, never lime/olive */
 body.mt-enabled .nt-chat-appearance-role-tab.is-active {
   color: #d6d6d6 !important;
-  border-bottom-color: #7a9bb8 !important;
-  background: color-mix(in srgb, #7a9bb8 10%, transparent) !important;
+  border-bottom-color: #d95791 !important;
+  background: color-mix(in srgb, #d95791 10%, transparent) !important;
 }
 
 body.mt-enabled .nt-chat-appearance-subtab.is-active,
 body.mt-enabled .nt-chat-appearance-category.is-active {
   color: #d6d6d6 !important;
-  border-color: #7a9bb8 !important;
-  background: color-mix(in srgb, #7a9bb8 10%, transparent) !important;
+  border-color: #d95791 !important;
+  background: color-mix(in srgb, #d95791 10%, transparent) !important;
 }
 
 body.mt-enabled .nt-chat-appearance-role-tabs {
@@ -33888,17 +33888,17 @@ body.mt-enabled #right-nav-panel #rm_button_bar :is(.fa, .fas, .far, .fab, .fa-s
   background: none !important;
 }
 
-/* Active filter / fav chips on character list: muted blue, not olive */
+/* Active filter / fav chips on character list: muted pink, not olive */
 body.mt-enabled #nt-character-workspace #rm_button_bar .menu_button.fav_on,
 body.mt-enabled #nt-character-workspace #rm_button_bar .menu_button.is-active,
 body.mt-enabled #CharListButtonAndHotSwaps .menu_button.fav_on,
 body.mt-enabled #right-nav-panel #rm_button_bar .menu_button.fav_on {
-  color: #7a9bb8 !important;
-  border-color: #7a9bb8 !important;
-  background: color-mix(in srgb, #7a9bb8 14%, transparent) !important;
+  color: #d95791 !important;
+  border-color: #d95791 !important;
+  background: color-mix(in srgb, #d95791 14%, transparent) !important;
 }
 
-/* Broad leftover green/olive → muted blue for common ST active chrome */
+/* Broad leftover green/olive → muted pink for common ST active chrome */
 body.mt-enabled :is(
   .menu_button.active,
   .menu_button.selected,
@@ -33907,7 +33907,7 @@ body.mt-enabled :is(
   .filteredByFavorites
 ),
 body.mt-enabled .filteredByFavorites {
-  color: #7a9bb8 !important;
+  color: #d95791 !important;
 }
 
 /* Catch remaining SmartTheme pink on native panels / workspaces */
@@ -33918,7 +33918,7 @@ body.mt-enabled .mt-native-panel,
 body.mt-enabled .nt-native-workspace {
   color: #d6d6d6;
   --SmartThemeBodyColor: #d6d6d6;
-  --active: #7a9bb8;
+  --active: #d95791;
 }
 
 /* =============================================================================
@@ -33928,11 +33928,11 @@ body.mt-enabled .nt-native-workspace {
    ============================================================================= */
 
 html body.mt-enabled {
-  --mt-accent: #7a9bb8 !important;
+  --mt-accent: #d95791 !important;
   --mt-accent-contrast: #0a0e14 !important;
-  --mt-accent-text: #a8c0d4 !important;
-  --active: #7a9bb8 !important;
-  --golden: #7a9bb8 !important;
+  --mt-accent-text: #e3a1bd !important;
+  --active: #d95791 !important;
+  --golden: #d95791 !important;
   --SmartThemeBodyColor: #d6d6d6 !important;
   --SmartThemeEmColor: #aeaeae !important;
   --SmartThemeQuoteColor: #a8a8a8 !important;
@@ -33943,15 +33943,15 @@ html body.mt-enabled {
   --SmartThemeBotMesBlurTintColor: #000000 !important;
   --SmartThemeUserMesBlurTintColor: #000000 !important;
   --SmartThemeShadowColor: transparent !important;
-  --SmartThemeCheckboxCheckColor: #7a9bb8 !important;
+  --SmartThemeCheckboxCheckColor: #d95791 !important;
   --SmartThemeCheckboxBgColor: #000000 !important;
   --SmartThemeCheckboxBorderColor: #7a7a7a !important;
-  accent-color: #7a9bb8 !important;
-  caret-color: #7a9bb8;
+  accent-color: #d95791 !important;
+  caret-color: #d95791;
   color: #d6d6d6;
 }
 
-/* ---- EVERY range input: thin gray track + square blue thumb ---- */
+/* ---- EVERY range input: thin gray track + square pink thumb ---- */
 html body.mt-enabled input[type="range"],
 html body.mt-enabled input[type="range"].neo-range-slider,
 html body.mt-enabled .neo-range-slider,
@@ -33985,8 +33985,8 @@ html body.mt-enabled .mt-native-panel input[type="range"] {
   background: transparent !important;
   box-shadow: none !important;
   outline: none !important;
-  accent-color: #7a9bb8 !important;
-  color: #7a9bb8 !important;
+  accent-color: #d95791 !important;
+  color: #d95791 !important;
   cursor: pointer;
 }
 
@@ -34012,9 +34012,9 @@ html body.mt-enabled .nt-pref-setting-control input[type="range"]::-webkit-slide
   width: 14px !important;
   height: 14px !important;
   margin-top: -5.5px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
@@ -34034,7 +34034,7 @@ html body.mt-enabled .nt-chat-appearance-number-control input[type="range"]::-mo
 html body.mt-enabled .nt-pref-setting-control input[type="range"]::-moz-range-progress {
   height: 3px !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
 }
 
 html body.mt-enabled input[type="range"]::-moz-range-thumb,
@@ -34043,9 +34043,9 @@ html body.mt-enabled .nt-chat-appearance-number-control input[type="range"]::-mo
 html body.mt-enabled .nt-pref-setting-control input[type="range"]::-moz-range-thumb {
   width: 14px !important;
   height: 14px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
@@ -34060,7 +34060,7 @@ html body.mt-enabled .ui-slider-horizontal {
 html body.mt-enabled .ui-slider-range,
 html body.mt-enabled .ui-slider-range-min,
 html body.mt-enabled .ui-slider-range-max {
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   border: 0 !important;
 }
 html body.mt-enabled .ui-slider-handle {
@@ -34068,13 +34068,13 @@ html body.mt-enabled .ui-slider-handle {
   height: 14px !important;
   top: -5.5px !important;
   margin: 0 !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
-/* ---- Remaining green/lime/olive highlights → muted blue ---- */
+/* ---- Remaining green/lime/olive highlights → muted pink ---- */
 html body.mt-enabled :is(
   .nt-chat-appearance-role-tab.is-active,
   .nt-chat-appearance-subtab.is-active,
@@ -34100,59 +34100,59 @@ html body.mt-enabled :is(
   .is-selected,
   .isSelected
 ) {
-  --active: #7a9bb8;
+  --active: #d95791;
 }
 
 html body.mt-enabled .nt-chat-appearance-role-tab.is-active {
-  border-bottom-color: #7a9bb8 !important;
+  border-bottom-color: #d95791 !important;
   color: #d6d6d6 !important;
 }
 html body.mt-enabled .nt-chat-appearance-subtab.is-active,
 html body.mt-enabled .nt-chat-appearance-category.is-active {
-  border-color: #7a9bb8 !important;
+  border-color: #d95791 !important;
   color: #d6d6d6 !important;
-  background: color-mix(in srgb, #7a9bb8 10%, transparent) !important;
+  background: color-mix(in srgb, #d95791 10%, transparent) !important;
 }
 html body.mt-enabled .mt-nav button.is-active {
-  border-left-color: #7a9bb8 !important;
-  color: #7a9bb8 !important;
+  border-left-color: #d95791 !important;
+  color: #d95791 !important;
 }
 html body.mt-enabled .mt-nav button.is-active::before {
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
 }
 html body.mt-enabled .mt-settings-subnav > button.is-active,
 html body.mt-enabled .mt-settings-category.is-active {
-  border-color: #7a9bb8 !important;
-  color: #7a9bb8 !important;
+  border-color: #d95791 !important;
+  color: #d95791 !important;
 }
 html body.mt-enabled :is(.fav_on, .menu_button.fav_on, .toggle_on, .filteredByFavorites, .world_set) {
-  color: #7a9bb8 !important;
-  border-color: color-mix(in srgb, #7a9bb8 62%, #7a7a7a) !important;
+  color: #d95791 !important;
+  border-color: color-mix(in srgb, #d95791 62%, #7a7a7a) !important;
 }
 html body.mt-enabled input[type="checkbox"]:checked,
 html body.mt-enabled input[type="radio"]:checked {
-  accent-color: #7a9bb8 !important;
-  background-color: #7a9bb8 !important;
-  border-color: #7a9bb8 !important;
+  accent-color: #d95791 !important;
+  background-color: #d95791 !important;
+  border-color: #d95791 !important;
 }
 html body.mt-enabled :focus-visible {
-  outline-color: #7a9bb8;
+  outline-color: #d95791;
 }
 html body.mt-enabled a:not(.menu_button):not(.nt-home-update-now) {
-  color: color-mix(in srgb, #7a9bb8 82%, #d6d6d6);
+  color: color-mix(in srgb, #d95791 82%, #d6d6d6);
 }
 
 /* Kill common ST green utility classes if present */
 html body.mt-enabled :is(.success, .text-success, .bg-success, .border-success, .green, .lime, .success_button) {
-  color: #7a9bb8 !important;
-  border-color: #7a9bb8 !important;
+  color: #d95791 !important;
+  border-color: #d95791 !important;
 }
 
-/* ---- Create Character: Behavior tab underline + close X → muted blue (never ST lime) ---- */
+/* ---- Create Character: Behavior tab underline + close X → muted pink (never ST lime) ---- */
 html body.mt-enabled #nt-character-create-modal .nt-character-create-tablist button.is-active {
   color: #d6d6d6 !important;
-  border-bottom-color: #7a9bb8 !important;
-  background: color-mix(in srgb, #7a9bb8 10%, transparent) !important;
+  border-bottom-color: #d95791 !important;
+  background: color-mix(in srgb, #d95791 10%, transparent) !important;
 }
 html body.mt-enabled #nt-character-create-modal .nt-modal-close,
 html body.mt-enabled .nt-modal-shell .nt-modal-close,
@@ -34165,9 +34165,9 @@ html body.mt-enabled .nt-modal-close {
 html body.mt-enabled #nt-character-create-modal .nt-modal-close:hover,
 html body.mt-enabled .nt-modal-shell .nt-modal-close:hover,
 html body.mt-enabled .nt-modal-close:hover {
-  border-color: #7a9bb8 !important;
-  color: #7a9bb8 !important;
-  background: color-mix(in srgb, #7a9bb8 8%, transparent) !important;
+  border-color: #d95791 !important;
+  color: #d95791 !important;
+  background: color-mix(in srgb, #d95791 8%, transparent) !important;
 }
 html body.mt-enabled #nt-character-create-modal .nt-modal-close svg,
 html body.mt-enabled .nt-modal-close svg {
@@ -34177,7 +34177,7 @@ html body.mt-enabled .nt-modal-close svg {
 
 /* ---- Talkativeness + every similar range: kill fat grey fill; thin #7a7a7a track ----
    ST custom CSS / theme often paints the <input> itself as a thick --subsub bar.
-   Force transparent fill + 3px track + square blue thumb, including #talkativeness_slider. */
+   Force transparent fill + 3px track + square pink thumb, including #talkativeness_slider. */
 html body.mt-enabled #talkativeness_slider,
 html body.mt-enabled #nt-character-create-modal #talkativeness_slider,
 html body.mt-enabled #form_create #talkativeness_slider,
@@ -34202,8 +34202,8 @@ html body.mt-enabled input[type="range"] {
   background-image: none !important;
   box-shadow: none !important;
   outline: none !important;
-  accent-color: #7a9bb8 !important;
-  color: #7a9bb8 !important;
+  accent-color: #d95791 !important;
+  color: #d95791 !important;
 }
 
 html body.mt-enabled #talkativeness_slider::-webkit-slider-runnable-track,
@@ -34235,10 +34235,10 @@ html body.mt-enabled input[type="range"]::-webkit-slider-thumb {
   width: 14px !important;
   height: 14px !important;
   margin-top: -5.5px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
-  background-color: #7a9bb8 !important;
+  background: #d95791 !important;
+  background-color: #d95791 !important;
   box-shadow: none !important;
 }
 
@@ -34258,7 +34258,7 @@ html body.mt-enabled #nt-character-create-modal #talkativeness_slider::-moz-rang
 html body.mt-enabled input[type="range"]::-moz-range-progress {
   height: 3px !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
 }
 
 html body.mt-enabled #talkativeness_slider::-moz-range-thumb,
@@ -34266,9 +34266,9 @@ html body.mt-enabled #nt-character-create-modal #talkativeness_slider::-moz-rang
 html body.mt-enabled input[type="range"]::-moz-range-thumb {
   width: 14px !important;
   height: 14px !important;
-  border: 1px solid #7a9bb8 !important;
+  border: 1px solid #d95791 !important;
   border-radius: 0 !important;
-  background: #7a9bb8 !important;
+  background: #d95791 !important;
   box-shadow: none !important;
 }
 
@@ -34298,7 +34298,7 @@ html body.mt-enabled .nt-home-list-empty small {
 
 /* Connection online glow: never mint/lime (0.1.14-donsac.7 leftover pass) */
 html body.mt-enabled .mt-connection-dot {
-  box-shadow: 0 0 0 4px color-mix(in srgb, #7a9bb8 18%, transparent) !important;
+  box-shadow: 0 0 0 4px color-mix(in srgb, #d95791 18%, transparent) !important;
 }
 html body.mt-enabled .mt-connection.is-offline .mt-connection-dot {
   box-shadow: 0 0 0 4px rgba(255, 105, 120, .1) !important;

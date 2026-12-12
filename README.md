@@ -2,10 +2,10 @@
 
 ## What
 
-Single SillyTavern extension = **NastyTavern UX** + **Donsac** black/muted-blue style baked into `style.css`. No separate theme JSON required.
+Single SillyTavern extension = **NastyTavern UX** + **Donsac** black/muted-pink style baked into `style.css`. No separate theme JSON required.
 
 - Upstream features: [AnNastyLoneGirl/NastyTavern-UI](https://github.com/AnNastyLoneGirl/NastyTavern-UI) `0.1.14`
-- Style: Donsac theme (black / `#d6d6d6` text, muted steel-blue accent `#7a9bb8`, square chrome, Arsenal/Saira/Voltaire)
+- Style: Donsac theme (black / `#d6d6d6` text, muted rose-pink accent `#d95791`, square chrome, Arsenal/Saira/Voltaire)
 - Fork version: `0.1.14-donsac.13`
 - Repo: **private** — Install from URL may need GitHub auth (see below)
 

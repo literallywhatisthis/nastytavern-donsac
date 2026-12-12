@@ -3,8 +3,8 @@ const MODULE = 'modern_tavern_ui';
 
 export const defaults = Object.freeze({
     enabled: true,
-    // Donsac muted steel blue — not gray-as-accent, not ST lime.
-    accent: '#7a9bb8',
+    // Donsac muted rose pink — not gray-as-accent, not ST lime.
+    accent: '#d95791',
     density: 'comfortable',
     radius: 0,
     navWidth: 222,
@@ -245,16 +245,17 @@ export function getSettings() {
         settings.compactNav = true;
         context.saveSettingsDebounced?.();
     }
-    // Migrate legacy gray-as-accent and leftover green/lime accents to Donsac blue.
+    // Migrate legacy gray, blue, and green/lime accents to Donsac pink.
     const accentNorm = String(settings.accent || '').trim().toLowerCase();
     const legacyAccents = new Set([
         '#d6d6d6', '#e0e0e0', '#cfcfcf', '#aeaeae', '#a8a8a8',
         '#0f0', '#00ff00', '#0f0f0f', '#7fff00', '#39ff14', '#32cd32',
         '#45ce7a', '#58b600', '#7fcdb1', '#9acd32', '#adff2f', '#90ee90',
         '#6b8e23', '#556b2f', '#808000', 'lime', 'limegreen', 'chartreuse', 'olivedrab',
+        '#7a9bb8',
     ]);
     if (!accentNorm || legacyAccents.has(accentNorm)) {
-        settings.accent = '#7a9bb8';
+        settings.accent = '#d95791';
         context.saveSettingsDebounced?.();
     }
     return settings;
